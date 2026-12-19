@@ -1,0 +1,26 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Runtime data
+data/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS/editor files
+.DS_Store
+.vscode/

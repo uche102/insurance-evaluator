@@ -1,0 +1,1 @@
+{"scripts":{"dev":"tsx src/server.ts","test":"tsx --test src/*.test.ts","typecheck":"tsc --noEmit"},"dependencies":{"genlayer-js":"^2.2.0","viem":"^2.21.0"},"devDependencies":{"tsx":"^4.19.2","typescript":"^5.7.2","@types/node":"^22.10.0"},"type":"module"}

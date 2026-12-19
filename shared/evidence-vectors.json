@@ -1,0 +1,9 @@
+{
+  "name": "multi-observation-boundaries",
+  "observations": [
+    {"source":"alpha","latitudeE6":"-9223372036854775808","longitudeE6":"9223372036854775807","observedAt":"0","rainfallMm":"0","unit":"","freshness":"新鮮"},
+    {"source":"é🌧","latitudeE6":"-1","longitudeE6":"1","observedAt":"1700000000","rainfallMm":"18446744073709551615","unit":"毫米","freshness":"fresh"}
+  ],
+  "serializedHex":"0x496e737572616e63654576616c7561746f722e45766964656e63652e76310000000200000005616c70686180000000000000007fffffffffffffff000000000000000000000000000000000000000000000006e696b0e9aeae00000006c3a9f09f8ca7ffffffffffffffff0000000000000001000000006553f100ffffffffffffffff00000006e6afabe7b1b3000000056672657368",
+  "digest":"0x717ec36ee81fda45bfdc513f7c6e0841f054e0f859d2f667f2f5991edf0e46b3"
+}
